@@ -1,0 +1,5 @@
+01|Tezlik oshirish|1|1.0
+02|To'xtash qoidasi|3|1.0
+03|Signal ishlatmaslik|1|1.0
+04|Piyoda o'tish joyi|5|2.0
+05|Telefon ishlatish|10|3.0

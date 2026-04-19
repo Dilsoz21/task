@@ -1,0 +1,2 @@
+AA1234567|Karimov Olim|01A123BC|Chevrolet|Malibu|2|faol
+BB7654321|Rahimova Nodira|60F789AB|Toyota|Camry|0|faol
